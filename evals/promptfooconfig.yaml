@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+description: Accuracy-first instructions (CLAUDE.md) vs. no system prompt
+
+prompts:
+  - id: file://prompts.js:baseline
+    label: baseline
+  - id: file://prompts.js:claudeMd
+    label: claude-md
+  - id: file://prompts.js:pasteReady
+    label: paste-ready
+
+providers: file://providers.yaml
+
+defaultTest: file://grader.yaml
+
+tests: file://cases.yaml
+
+outputPath: results/latest.json
